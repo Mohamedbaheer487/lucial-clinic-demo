@@ -1,0 +1,2 @@
+:root{--bg:#f5efe7;--side:#2e2219;--card:#fdfaf6;--card2:#ebe1d4;--line:rgba(70,48,30,.1);--tx:#2e2219;--tx2:#4d3c2e;--mut:#8b7765;--acc:#6b4a2f;--acc2:#b8946a;--accTx:#fff;--in:#fffdfa;--scheme:light}
+.side #nav a{color:#e3d2bd}.side #nav a.on{background:rgba(255,255,255,.1);color:#fff}.side .logo b{color:#fff;font-family:'Gilda Display',serif;letter-spacing:.12em}.side .logo small{color:#e9cfa8}.side-f>*{color:#e3d2bd;border-color:rgba(255,255,255,.14)}
